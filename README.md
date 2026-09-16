@@ -156,9 +156,10 @@ sequenceDiagram
 - Persistence. Reservations, allowances and credits live in memory; production
   keeps them in a database with a unique index on the transaction.
 - Withdrawing a Gateway balance, which is a signature by the owner of `PAY_TO`.
-- Base and Solana. The same two flows on those chains run at
-  [helprentdanang.com](https://helprentdanang.com/for-agents/); for x402 on Base
-  see [x402-paid-endpoint](https://github.com/PaulBurgEth/x402-paid-endpoint).
+- Base and Solana. The same two flows on those chains, running at the same
+  site: [x402-paid-endpoint](https://github.com/PaulBurgEth/x402-paid-endpoint)
+  for Base, [solana-usdc-payments](https://github.com/PaulBurgEth/solana-usdc-payments)
+  for Solana.
 
 ## Licence
 
