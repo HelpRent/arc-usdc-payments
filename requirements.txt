@@ -1,0 +1,2 @@
+eth-account==0.13.7   # signing, for the payer scripts and DRY_RUN
+segno==1.6.6          # optional: QR codes on the checkout page
